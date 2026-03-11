@@ -1,0 +1,180 @@
+/* AppointmentList.css */
+
+/* Main container */
+.appointments-container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page title */
+.page-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #1890ff;
+}
+
+/* Status message (loading / error / empty) */
+.status-message {
+  text-align: center;
+  font-size: 16px;
+  padding: 20px 0;
+  color: #595959;
+}
+
+.status-message.error {
+  color: #ff4d4f;
+}
+
+/* Table wrapper for horizontal scrolling */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+/* Appointment table */
+.appointments-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+/* Table header */
+.appointments-table thead {
+  background-color: #f0f5ff;
+}
+
+.appointments-table th {
+  padding: 12px 15px;
+  text-align: left;
+  font-weight: 600;
+  color: #595959;
+  border-bottom: 2px solid #e8e8e8;
+}
+
+/* Table body */
+.appointments-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #434343;
+}
+
+/* Row hover effect */
+.appointments-table tbody tr:hover {
+  background-color: #f5f5f5;
+}
+
+/* Status badge */
+.status-badge {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #ffffff;
+  text-transform: capitalize;
+}
+
+/* Paid */
+.status-badge.paid {
+  background-color: #52c41a;
+}
+
+/* Pending */
+.status-badge.pending {
+  background-color: #faad14;
+}
+
+/* Failed / rejected */
+.status-badge.failed,
+.status-badge.rejected {
+  background-color: #ff4d4f;
+}
+
+/* Approved */
+.status-badge.approved {
+  background-color: #1890ff;
+}
+
+/* Button container for doctor actions */
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+/* ================== Buttons ================== */
+
+/* Base button styles */
+button,
+button:focus {
+  font-family: inherit;
+  font-size: 14px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #fff;
+}
+
+/* Blue button (Pay) */
+button[color="blue"] {
+  background-color: #1890ff;
+}
+
+button[color="blue"]:hover {
+  background-color: #40a9ff;
+}
+
+/* Green button (View Receipt / Approve) */
+button[color="green"] {
+  background-color: #52c41a;
+}
+
+button[color="green"]:hover {
+  background-color: #73d13d;
+}
+
+/* Red button (Reject) */
+button[color="red"] {
+  background-color: #ff4d4f;
+}
+
+button[color="red"]:hover {
+  background-color: #ff7875;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .appointments-table th,
+  .appointments-table td {
+    padding: 10px 8px;
+  }
+
+  .appointments-table {
+    min-width: 600px;
+  }
+}
+
+@media (max-width: 480px) {
+  .appointments-table {
+    min-width: 500px;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .page-title {
+    font-size: 24px;
+  }
+}

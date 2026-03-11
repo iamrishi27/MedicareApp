@@ -1,0 +1,247 @@
+/* PaymentMethods.css */
+
+/* Main container */
+.payment-container {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Error message */
+.error-message {
+  color: #ff4d4f;
+  margin-bottom: 10px;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* Payment options container */
+.payment-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+/* Individual payment option button */
+.payment-option {
+  flex: 1 1 30%;
+  min-width: 100px;
+  padding: 12px 10px;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  border: 2px solid transparent;
+  font-weight: 500;
+}
+
+.payment-option:hover {
+  background-color: #e6f7ff;
+}
+
+.payment-option.active {
+  border-color: #1890ff;
+  background-color: #bae7ff;
+}
+
+/* Icon inside payment option */
+.payment-option .icon {
+  font-size: 24px;
+  color: #1890ff;
+}
+
+/* Pay button */
+.pay-btn {
+  width: 100%;
+  padding: 12px 0;
+  margin-top: 15px;
+  background-color: #1890ff;
+  color: #ffffff;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.pay-btn:hover {
+  background-color: #40a9ff;
+}
+
+.pay-btn.green {
+  background-color: #52c41a;
+}
+
+.pay-btn.green:hover {
+  background-color: #73d13d;
+}
+
+.pay-btn.cancel {
+  background-color: #ff4d4f;
+  margin-top: 8px;
+}
+
+.pay-btn.cancel:hover {
+  background-color: #ff7875;
+}
+
+/* Input fields */
+input[type="text"],
+input[type="password"],
+select {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #d9d9d9;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+select:focus {
+  border-color: #1890ff;
+  box-shadow: 0 0 3px rgba(24, 144, 255, 0.4);
+}
+
+/* OTP box container */
+.otp-box {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin: 12px 0;
+}
+
+/* OTP input field */
+.otp-box input {
+  width: 45px;
+  height: 45px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.otp-box input:focus {
+  border-color: #1890ff;
+  box-shadow: 0 0 3px rgba(24, 144, 255, 0.4);
+}
+
+/* Status box */
+.status-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #f5f5f5;
+  text-align: center;
+}
+
+/* Spinner animation */
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #f0f0f0;
+  border-top: 5px solid #1890ff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 10px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Success icon */
+.success-icon {
+  font-size: 48px;
+  color: #52c41a;
+}
+
+/* Stepper container */
+.stepper {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.stepper::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background-color: #d9d9d9;
+  z-index: 0;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.step-circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #d9d9d9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  font-weight: bold;
+  margin-bottom: 6px;
+  transition: all 0.3s ease;
+}
+
+.step.active .step-circle {
+  background-color: #1890ff;
+}
+
+.step-label {
+  font-size: 12px;
+  text-align: center;
+  max-width: 70px;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .payment-container {
+    padding: 15px;
+  }
+
+  .payment-option {
+    flex: 1 1 45%;
+    min-width: 90px;
+  }
+
+  .otp-box input {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+}

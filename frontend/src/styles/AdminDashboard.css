@@ -1,0 +1,133 @@
+/* src/styles/AdminDashboard.css */
+
+/* ================== GENERAL ================== */
+.dashboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Arial', sans-serif;
+  color: #333;
+}
+
+.dashboard-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #0d6efd; /* bootstrap blue for header */
+}
+
+.user-name {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+/* ================== LOADING & ERROR ================== */
+.loading-text,
+.error-text {
+  text-align: center;
+  margin-top: 20vh;
+  font-size: 1.2rem;
+  color: #888;
+}
+
+.error-text {
+  color: #dc3545; /* bootstrap red */
+}
+
+/* ================== STATS GRID ================== */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.stat-card {
+  background: #f8f9fa; /* light gray */
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  font-weight: 600;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Different colors for status cards */
+.stat-card.approved {
+  background-color: #d1e7dd; /* green */
+  color: #0f5132;
+}
+
+.stat-card.pending {
+  background-color: #fff3cd; /* yellow */
+  color: #664d03;
+}
+
+.stat-card.rejected {
+  background-color: #f8d7da; /* red */
+  color: #842029;
+}
+
+.stat-card.revenue {
+  background-color: #cfe2ff; /* blue */
+  color: #084298;
+}
+
+/* ================== SECTION TITLES ================== */
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #0d6efd;
+  display: inline-block;
+  padding-bottom: 0.25rem;
+}
+
+/* ================== APPOINTMENTS LIST ================== */
+.appointments-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.appointment-card {
+  background: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 1rem;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.appointment-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.appointment-card p {
+  margin: 0.25rem 0;
+  font-size: 0.95rem;
+}
+
+.appointment-card p strong {
+  color: #0d6efd;
+}
+
+/* ================== RESPONSIVE ================== */
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  }
+
+  .appointments-list {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-container {
+    padding: 1rem;
+  }
+}

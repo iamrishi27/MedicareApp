@@ -1,0 +1,47 @@
+/* ===== Pagination.css ===== */
+
+/* Container */
+.pagination-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* Page Buttons */
+.pagination-btn {
+  padding: 6px 12px;
+  min-width: 36px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  color: #374151;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pagination-btn:hover:not(.disabled) {
+  background: #4f46e5;
+  color: #ffffff;
+  border-color: #4f46e5;
+}
+
+/* Active page */
+.pagination-btn.active {
+  background: #4f46e5;
+  color: #ffffff;
+  border-color: #4f46e5;
+}
+
+/* Disabled button */
+.pagination-btn.disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+  background: #f3f4f6;
+  color: #9ca3af;
+  border-color: #d1d5db;
+}

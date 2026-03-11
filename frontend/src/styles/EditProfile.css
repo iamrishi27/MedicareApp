@@ -1,0 +1,225 @@
+/* ===============================
+   Main Container
+=================================*/
+
+.edit-profile-container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+  background: #f4f7fb;
+  box-sizing: border-box;
+}
+
+
+/* ===============================
+   Card Wrapper
+=================================*/
+
+.edit-profile-card {
+  width: 100%;
+  max-width: 700px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+
+/* ===============================
+   Page Title
+=================================*/
+
+.edit-profile-card h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 26px;
+  font-weight: 600;
+  color: #333;
+}
+
+
+/* ===============================
+   Error Message
+=================================*/
+
+.edit-error {
+  color: #d93025;
+  background: #ffe6e6;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+
+/* ===============================
+   Form Wrapper
+=================================*/
+
+.edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
+/* ===============================
+   Inputs & Textareas
+=================================*/
+
+.edit-form input,
+.edit-form textarea,
+.edit-form select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #dcdcdc;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.25s ease;
+  box-sizing: border-box;
+}
+
+
+/* Input focus effect */
+
+.edit-form input:focus,
+.edit-form textarea:focus,
+.edit-form select:focus {
+  border-color: #2a7ade;
+  box-shadow: 0 0 0 2px rgba(42,122,222,0.15);
+}
+
+
+/* ===============================
+   Textarea Styling
+=================================*/
+
+.edit-form textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+
+/* ===============================
+   File Input
+=================================*/
+
+.edit-form input[type="file"] {
+  border: none;
+  padding: 5px;
+  font-size: 14px;
+}
+
+
+/* ===============================
+   Profile Preview Image
+=================================*/
+
+.profile-preview {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-top: 10px;
+  border: 3px solid #e6e6e6;
+  align-self: center;
+}
+
+
+/* ===============================
+   Buttons
+=================================*/
+
+.edit-form button {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+
+/* Save Button */
+
+.edit-form button:first-of-type {
+  background: #2a7ade;
+  color: white;
+}
+
+
+/* Save Button Hover */
+
+.edit-form button:first-of-type:hover {
+  background: #1f5fb8;
+}
+
+
+/* Disabled Save Button */
+
+.edit-form button:first-of-type:disabled {
+  background: #9fbbe6;
+  cursor: not-allowed;
+}
+
+
+/* Cancel Button */
+
+.edit-form button:last-of-type {
+  background: #e5e7eb;
+  color: #333;
+}
+
+
+/* Cancel Hover */
+
+.edit-form button:last-of-type:hover {
+  background: #d6d9de;
+}
+
+
+/* ===============================
+   Responsive Design
+=================================*/
+
+@media (max-width: 768px) {
+
+  .edit-profile-card {
+    padding: 20px;
+  }
+
+  .edit-profile-card h2 {
+    font-size: 22px;
+  }
+
+  .profile-preview {
+    width: 100px;
+    height: 100px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .edit-profile-container {
+    padding: 20px 10px;
+  }
+
+  .edit-form input,
+  .edit-form textarea,
+  .edit-form select {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .edit-form button {
+    font-size: 14px;
+  }
+
+}

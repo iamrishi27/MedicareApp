@@ -1,0 +1,119 @@
+/* ===== Container ===== */
+.paginated-manage-container {
+  min-height: 100vh;
+  background: #f9fafb;
+  padding: 60px 80px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* ===== Title ===== */
+.paginated-page-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 30px;
+}
+
+/* ===== Table Wrapper ===== */
+.paginated-table-wrapper {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+}
+
+/* ===== Table ===== */
+.paginated-users-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.paginated-users-table th,
+.paginated-users-table td {
+  padding: 16px 20px;
+  font-size: 14px;
+  color: #374151;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.paginated-users-table th {
+  background: #f3f4f6;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 13px;
+  color: #6b7280;
+  letter-spacing: 0.7px;
+}
+
+/* ===== Row Hover ===== */
+.paginated-users-table tbody tr:hover {
+  background: #f9fafb;
+  transition: all 0.2s ease;
+}
+
+/* ===== Actions Buttons ===== */
+/* .paginated-actions-cell {
+  display: flex;
+  gap: 8px;
+}
+
+.paginated-btn {
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.paginated-btn.edit {
+  background: #eef2ff;
+  color: #4f46e5;
+  border-color: #e0e7ff;
+}
+
+.paginated-btn.edit:hover {
+  background: #4f46e5;
+  color: #fff;
+}
+
+.paginated-btn.delete {
+  background: #fef2f2;
+  color: #dc2626;
+  border-color: #fee2e2;
+}
+
+.paginated-btn.delete:hover {
+  background: #dc2626;
+  color: #fff;
+}
+
+
+.paginated-loader,
+.paginated-error,
+.paginated-no-data {
+  text-align: center;
+  margin-top: 80px;
+  font-size: 16px;
+  color: #6b7280;
+} */
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .paginated-manage-container {
+    padding: 40px 20px;
+  }
+
+  .paginated-users-table th,
+  .paginated-users-table td {
+    padding: 12px 10px;
+    font-size: 13px;
+  }
+
+  .paginated-btn {
+    padding: 4px 10px;
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,39 @@
+/* src/styles/MedicalHistoryCard.css */
+
+.medical-history-card {
+  background-color: #f9fafb; /* light gray */
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.medical-history-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+}
+
+.medical-history-card p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #374151; /* gray-700 */
+}
+
+.medical-history-card .label {
+  font-weight: 600;
+  color: #111827; /* gray-900 */
+}
+
+@media (max-width: 768px) {
+  .medical-history-card {
+    padding: 14px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .medical-history-card {
+    padding: 12px 14px;
+    font-size: 13px;
+  }
+}

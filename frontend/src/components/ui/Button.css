@@ -1,0 +1,60 @@
+
+.btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-family: inherit;
+  font-size: 14px;
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  display: inline-block;
+}
+
+/* Blue button */
+.btn-blue {
+  background-color: #1890ff;
+}
+
+.btn-blue:hover {
+  background-color: #40a9ff;
+}
+
+/* Green button */
+.btn-green {
+  background-color: #52c41a;
+}
+
+.btn-green:hover {
+  background-color: #73d13d;
+}
+
+/* Red button */
+.btn-red {
+  background-color: #ff4d4f;
+}
+
+.btn-red:hover {
+  background-color: #ff7875;
+}
+
+/* Gray button */
+.btn-gray {
+  background-color: #808080;
+}
+
+.btn-gray:hover {
+  background-color: #a0a0a0;
+}
+
+/* Disabled button */
+.btn-disabled {
+  background-color: #bfbfbf;
+  cursor: not-allowed;
+}
+
+
+.btn + .btn {
+  margin-left: 8px;
+}

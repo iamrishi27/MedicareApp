@@ -1,0 +1,101 @@
+/* ===================================== */
+/* ============ GLOBAL FOOTER ========== */
+/* ===================================== */
+
+.footer {
+  position: relative;
+  background: linear-gradient(
+    135deg,
+    #1e3a8a,
+    #0f172a
+  );                                /* Dark matching blue */
+
+  color: #ffffff;
+  padding: 4px 20px;
+  text-align: center;
+  margin-top: auto;
+}
+
+
+/* Decorative top line */
+
+.footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 70%;
+  height: 3px;
+  background: linear-gradient(to right, #0ea5e9, #38bdf8);
+  border-radius: 50px;
+}
+
+
+/* ===================================== */
+/* ============ CONTENT AREA =========== */
+/* ===================================== */
+
+.footer-content {
+  max-width: 900px;
+  margin: auto;
+  line-height: 1.8;
+  font-size: 15px;
+  opacity: 0.95;
+}
+
+.footer-content p {
+  margin: 12px 0;
+}
+
+
+/* ===================================== */
+/* ============== LINKS ================ */
+/* ===================================== */
+
+.footer-content a {
+  color: #38bdf8;                   /* Light blue links */
+  text-decoration: none;
+  font-weight: 500;
+  margin: 0 6px;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+
+/* Animated underline */
+
+.footer-content a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: #ffffff;
+  transition: 0.3s ease;
+}
+
+.footer-content a:hover::after {
+  width: 100%;
+}
+
+.footer-content a:hover {
+  color: #ffffff;
+}
+
+
+/* ===================================== */
+/* ============= RESPONSIVE ============ */
+/* ===================================== */
+
+@media (max-width: 768px) {
+
+  .footer {
+    padding: 35px 15px;
+  }
+
+  .footer-content {
+    font-size: 14px;
+  }
+}

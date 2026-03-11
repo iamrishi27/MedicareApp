@@ -1,0 +1,133 @@
+/* ===================================== */
+/* ========== GLOBAL HEADER ============ */
+/* ===================================== */
+
+.header {
+  position: sticky;                 /* Stays at top when scrolling */
+  top: 0;                           /* Stick to top */
+  z-index: 1000;                    /* Stay above all elements */
+
+  display: flex;                    /* Horizontal layout */
+  justify-content: space-between;   /* Space between logo & nav */
+  align-items: center;              /* Vertical center alignment */
+
+  height: 75px;                     /* Fixed height */
+  padding: 0 50px;                  /* Left & right spacing */
+
+  background: linear-gradient(
+    135deg,
+    #0ea5e9,
+    #2563eb
+  );                                /* Medical blue gradient */
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); /* Soft shadow */
+}
+
+
+/* ===================================== */
+/* =============== LOGO ================ */
+/* ===================================== */
+
+.logo a {
+  font-size: 24px;                  /* Large text */
+  font-weight: 700;                 /* Bold */
+  color: #ffffff;                   /* White */
+  text-decoration: none;            /* Remove underline */
+  letter-spacing: 1px;              /* Spacing between letters */
+  transition: 0.3s ease;            /* Smooth animation */
+}
+
+.logo a:hover {
+  transform: scale(1.05);           /* Slight zoom */
+  opacity: 0.9;                     /* Slight fade */
+}
+
+
+/* ===================================== */
+/* ============ NAVIGATION ============= */
+/* ===================================== */
+
+.nav {
+  display: flex;                    /* Horizontal links */
+  align-items: center;              
+  gap: 28px;                        /* Space between links */
+}
+
+
+/* Navigation links */
+
+.nav-link {
+  position: relative;               /* Required for underline animation */
+  color: #ffffff;                   /* White text */
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+
+/* Animated underline effect */
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background-color: #ffffff;
+  transition: 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;                      /* Expands underline */
+}
+
+.nav-link:hover {
+  opacity: 0.85;
+}
+
+
+/* ===================================== */
+/* ============ LOGOUT BUTTON ========== */
+/* ===================================== */
+
+.btn-logout {
+  padding: 8px 22px;                /* Button padding */
+  border-radius: 30px;              /* Rounded pill */
+  border: none;
+
+  font-weight: 600;
+  cursor: pointer;
+
+  background-color: #ffffff;        
+  color: #2563eb;
+
+  transition: all 0.3s ease;
+}
+
+.btn-logout:hover {
+  background-color: #ef4444;        /* Red hover */
+  color: #ffffff;
+  transform: translateY(-2px);      /* Lift effect */
+  box-shadow: 0 8px 18px rgba(239, 68, 68, 0.4);
+}
+
+
+/* ===================================== */
+/* ============= RESPONSIVE ============ */
+/* ===================================== */
+
+@media (max-width: 900px) {
+
+  .header {
+    padding: 0 20px;                /* Smaller padding */
+  }
+
+  .nav {
+    gap: 15px;                      /* Reduce space */
+  }
+
+  .nav-link {
+    font-size: 14px;                /* Smaller font */
+  }
+}
